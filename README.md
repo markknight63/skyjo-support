@@ -1,5 +1,6 @@
 ---
 title: Sky MCK Support
+permalink: /
 ---
 
 # Sky MCK Support
